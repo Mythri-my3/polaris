@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Memos",
+    "slug": "memos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mythrisathish.memos"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "memos"
+  }
+}

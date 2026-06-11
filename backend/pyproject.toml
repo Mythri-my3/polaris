@@ -1,0 +1,29 @@
+[project]
+name = "memos-backend"
+version = "0.1.0"
+description = "FastAPI + Celery backend for Memos local audio transcription & career intelligence journal"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.28.0",
+    "celery>=5.3.6",
+    "redis>=5.0.2",
+    "sqlalchemy>=2.0.28",
+    "psycopg2-binary>=2.9.9",
+    "pgvector>=0.2.5",
+    "pydantic-settings>=2.2.1",
+    "python-multipart>=0.0.9",
+    "python-jose[cryptography]>=3.3.0",
+    "passlib[bcrypt]>=1.7.4",
+    "faster-whisper>=1.0.1",
+    "openai>=1.14.0",
+    "pydantic>=2.6.4",
+    "email-validator"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
